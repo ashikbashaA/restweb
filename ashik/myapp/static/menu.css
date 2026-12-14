@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: gray;
+    color: black;
+    text-align: center;
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 34px;
+    letter-spacing: 2px;
+    margin: 10px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    margin: 5px;
+}
+
+.menu-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.box {
+    background-color: white;
+    width: 240px;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.pic1 {
+    width: 240px;
+    height: 160px;
+    background-image: url("dosa.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.pic2 {
+    width: 240px;
+    height: 160px;
+    background-image: url("paneer tikka.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.pic3 {
+    width: 240px;
+    height: 160px;
+    background-image: url("mutton biryani.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.pic4 {
+    width: 240px;
+    height: 160px;
+    background-image: url("gulab jamun.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+h2 {
+    color: blue;
+    font-size: 22px;
+}
+
+h3 {
+    color: black;
+    font-size: 18px;
+}
+
+p {
+    font-size: 15px;
+}
+
+footer {
+    position: fixed;
+    width:100%;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color:  black;
+    color: white;
+    padding: 15px;
+    font-size: 14px;
+    text-align: center;
+}

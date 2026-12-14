@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: lightgray;
+    color: black;
+    text-align: center;
+}
+header {
+    background-color: black;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 34px;
+    letter-spacing: 2px;
+    margin: 10px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    margin: 5px;
+}
+
+.box {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h2 {
+    color: blue;
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+}
+
+footer {
+    position:fixed;
+    bottom: 0;
+    left: 0;
+    width:100%;
+    background-color: black;
+    color: white;
+    padding: 15px;
+    font-size: 14px;
+    text-align: center;
+}
